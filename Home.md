@@ -3,7 +3,7 @@
 ## Project Architecture
 
 ### Core Components
-1. **Server Class** - Main server implementation [wiki/server.md](server/index.md)  or [server/index.js](../server/index.js)
+1. **Server Class** - Main server implementation [wiki/server.md](wiki/server/index.md)  or [server/index.js](../server/index.js)
 2. **Response Class** - Handles HTTP response formatting [wiki/server/response.md](server/response.md) or [server/response.js](../server/response.js)
 3. **HTTP Parser** - Custom HTTP request parsing implementation [wiki/lib/httpParser.md](lib/httpParser.md) or [lib/httpParser.js](../lib/httpParser.js)
 4. **Socket Handler** - TCP socket management
