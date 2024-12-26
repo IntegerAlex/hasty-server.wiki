@@ -1,0 +1,1 @@
+This project is licensed under **GOFL** (Global Opensource softwares Free License) - see the [LICENSE](https://github.com/IntegerAlex/hasty-server/blob/master/LICENSE.md) file for details.
